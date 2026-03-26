@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "status": "review",
+      "title": "TOS-187: Interaction Gating, Membership Transitions & Analytics",
+      "description": "Wire up non-member interaction gating, welcome toast on join, member like actions, and topic-level analytics events for the community detail page.",
+      "worktree": "irvine",
+      "agent": "claude",
+      "id": "e63bf1f3-e346-488e-b495-0776bd5b7b67",
+      "createdAt": "2026-03-26T01:37:04.409Z",
+      "statusChangedAt": "2026-03-26T01:54:26.510Z"
+    }
+  ],
+  "agents": [
+    "Agent 1",
+    "Agent 2",
+    "Agent 3",
+    "Antigravity"
+  ],
+  "worktrees": [
+    "austin",
+    "irvine",
+    "tel-aviv"
+  ]
+}
